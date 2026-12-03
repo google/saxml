@@ -1195,8 +1195,6 @@ absl::Status List(absl::string_view id, ModelDetail* model) {
 
 absl::Status List(const AdminOptions& options, absl::string_view id,
                   ModelDetail* model) {
-  std::string content;
-
   char* outputStr = nullptr;
   int outputSize = 0;
   char* errMsgStr = nullptr;
@@ -1232,8 +1230,6 @@ absl::Status ListAll(absl::string_view id, std::vector<std::string>* models) {
 
 absl::Status ListAll(const AdminOptions& options, absl::string_view id,
                      std::vector<std::string>* models) {
-  std::string content;
-
   char* outputStr = nullptr;
   int outputSize = 0;
   char* errMsgStr = nullptr;
@@ -1264,8 +1260,6 @@ absl::Status ListAllDetails(absl::string_view id,
 
 absl::Status ListAllDetails(const AdminOptions& options, absl::string_view id,
                             std::vector<ModelDetail>* models) {
-  std::string content;
-
   char* outputStr = nullptr;
   int outputSize = 0;
   char* errMsgStr = nullptr;
@@ -1326,8 +1320,6 @@ absl::Status Stats(absl::string_view id,
 
 absl::Status Stats(const AdminOptions& options, absl::string_view id,
                    std::vector<ModelServerTypeStat>* stats) {
-  std::string content;
-
   char* outputStr = nullptr;
   int outputSize = 0;
   char* errMsgStr = nullptr;
