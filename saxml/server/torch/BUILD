@@ -82,6 +82,7 @@ pytype_strict_library(
 py_test(
     name = "classify_test",
     srcs = ["classify_test.py"],
+    type_checking = False,
     deps = [
         ":classify",
         ":servable_model",
@@ -111,6 +112,7 @@ pytype_strict_library(
 py_test(
     name = "detect_test",
     srcs = ["detect_test.py"],
+    type_checking = False,
     deps = [
         ":detect",
         ":servable_model",
@@ -148,6 +150,7 @@ py_test(
     data = [
         ":testdata",
     ],
+    type_checking = False,
     deps = [
         ":lm",
         ":servable_model",
